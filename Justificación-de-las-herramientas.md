@@ -1,11 +1,11 @@
-##  API DESARROLLADA EN JAVASCRIPT CON NODEJS Y EXPRESS
+##  API Desarrollada en JavaScript con NodeJS y EXPRESS
 La API que otorga los servicios web a nuestro cliente de Android se desarrolló en JavaScript con NodeJS debido a que esta tecnología tiene una curva de aprendizaje relativamente corta, por lo que se nos facilitó entenderla y ponerla en práctica. Por otro lado, Node JS proporciona un manejo seguro y eficaz de los datos, a través de la creación de endpoints de una manera muy simple. 
 
-##  UTILIZACIÓN DE MYSQL COMO MANEJADOR DE BASE DE DATOS
+##  Utilización de MySQL como manejador de base de datos
 Al utilizar MySQL se nos proporciona un manejador de base de datos relacional, que nos permite modelar nuestros datos de una manera muy eficaz. De la misma manera se utilizó MySQL debido a que nos permite crear nuestras tablas automáticamente desde la API con el ORM Sequelize. De esa manera existe una total consistencia entre el Servidor Web y MySQL.
 
-##  DESARROLLO DE LA APLICACIÓN MÓVIL CON ANDROID UTILIZANDO JAVA Y KOTLIN
+##  Desarrollo de la aplicación móvil con Android utilizando Java y Kotlin
 Se desarrolló la aplicación móvil que consume nuestro servidor con la utilización de Java y Kotlin, se utiliza Java debido a que es un lenguaje que es muy conocido para nosotros, además de que ofrece una gran cantidad de herramientas para el backend de nuestra aplicación. Por otro lado se utilizó Kotlin que nos permite consumir la API a través de la declaración de servicios y que junto con la librería Gson permite el buen manejo de los JSON que el servidor provee.
 
-## DESARROLLO UTILIZACIÓN DE GITHUB PARA EL MANEJO DE VERSIONES
+## Desarrollo de utilización de GitHub para el manejo de versiones
 Se utiliza GitHub como manejador de control de versiones, debido a que todos los miembros del equipo están familiarizados con dicho control de versiones, lo que hizo nula la curva de aprendizaje. Por otro lado las ventajas de github son diversas, por ejemplo el uso de sus funcionalidades de forking, pull request y merging hace que la colaboración del proyecto sea muy sencilla; otra gran característica de github es que sus proyectos son open-source lo que permite visualizar y ver códigos similares a los que estás trabajando; y por último, es una herramienta gratuita.
